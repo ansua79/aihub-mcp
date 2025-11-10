@@ -1,0 +1,65 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# MCP
+.mcp/
+
+# Downloads
+download.tar
+download_*.tar
+dataset_*.tar
+
+# Test files
+test_output.txt
+
+# Node modules (for MCP Inspector)
+node_modules/
+
+# Local development documentation (keep only README.md for GitHub)
+QUICKSTART.md
+CLAUDE.md
+GITHUB_UPLOAD.md
+
+# AI Hub shell script (not needed in repository)
+aihubshell
